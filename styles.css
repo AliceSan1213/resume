@@ -1,0 +1,126 @@
+
+:root {
+    --primary-dark: #23315a; 
+    --secondary-dark: #374a7a; 
+    --accent-dark: #1f2a48; 
+    --text-white: white;
+    --text-light-gray: #e0e0e0; 
+    --accent-info: #5dc1ff; 
+    --accent-warning: #ffd700; 
+}
+
+
+body {
+    background-color: var(--primary-dark);
+    color: var(--text-light-gray);
+    padding-top: 70px;
+    font-family: 'Arial', sans-serif;
+    font-size: 1.30rem;
+}
+
+.bg-secondary-dark {
+    background-color: var(--secondary-dark) !important;
+}
+.text-muted {
+    color: var(--text-light-gray) !important;
+}
+
+.header-banner {
+    background: url('PIM.jpg ') no-repeat center center;
+    background-size: cover;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.header-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Dark Overlay */
+    z-index: 1;
+}
+
+.header-banner .row {
+    position: relative;
+    z-index: 2;
+}
+
+.navbar-logo {
+    height: 30px; 
+    width: 30px;
+    object-fit: contain;
+    background-color: white; 
+    padding: 3px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.section-title {
+    color: var(--accent-info);
+    font-weight: bold;
+    border-bottom: 3px solid var(--secondary-dark);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+
+.divider {
+    border-top: 1px solid var(--secondary-dark);
+    opacity: 0.5;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+.profile-img-large {
+    width: 300px; 
+    height: 300px;
+    object-fit: cover;
+    border: 7px solid var(--accent-warning);
+    transition: transform 0.3s ease;
+}
+
+
+.custom-table {
+    border: none;
+    margin-top: 15px;
+}
+
+.custom-table th {
+    background-color: var(--secondary-dark) !important;
+    color: var(--text-white);
+    border-bottom: 2px solid var(--primary-dark);
+}
+
+.custom-table td {
+    color: var(--text-light-gray);
+    border-color: var(--secondary-dark);
+}
+
+
+.list-group-item {
+    background-color: var(--secondary-dark) !important;
+    border-color: var(--primary-dark) !important;
+    padding: 15px 20px;
+}
+
+.education-logo-large {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    background-color: white; 
+    padding: 5px; 
+    border: 1px solid var(--text-light-gray);
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.education-card .card-body {
+    display: flex;
+    align-items: center; 
+}
